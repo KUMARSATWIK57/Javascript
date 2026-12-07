@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#stop{
+    border: white solid 2px;
+    border-radius: 3px;
+    padding:5px;
+    margin-left:2px;
+}
+#start{
+    border: white solid 3px;
+     border-radius: 3px;
+    padding:5px;
+    margin-right:2px;
+     margin-left:5px;
+}
+
+
+
+.nav{
+    height : 100px;
+    width : 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: rgb(86, 170, 170);
+
+    
+}
+.hr{
+    height: 2px;
+    width: 100%;
+    background-color: rgb(69, 69, 103);
+}
+
+#erp{
+    height:40px;
+    width:100px;
+    border: 1px black solid;
+    padding: 20px 20px 5px 50px;
+    background-color: silver;
+}
+
+
+
+#youtube{
+    height:40px;
+    width:120px;
+    border: 1px black solid;
+    padding : 20px 20px 5px 20px;
+}
+
+
+

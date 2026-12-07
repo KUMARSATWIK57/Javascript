@@ -25,9 +25,9 @@ const JsUser = {
 // console.log(JsUser[mySym]);
 
 
-JsUser.email = "hitesh@chatgpt.com"
+// JsUser.email = "hitesh@chatgpt.com"
 // Object.freeze(JsUser)
-JsUser.email = "hitesh@microsoft.com"
+// JsUser.email = "hitesh@microsoft.com"
 // console.log(JsUser);
 
 JsUser.greeting = function(){

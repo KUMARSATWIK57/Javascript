@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html Event</title>
+</head>
+<body style="background-color: #414141; color:aliceblue">
+    <h2>Amazing image</h2>
+    <div>
+        <ul id="images">
+        <li><img width="200px" id="photoshop" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_CDng-oYwJ5j15Hp8K6veA4XDCK7sLH5ggpcaNt_e1A&s=10" alt="photoshop"</li>
+        <li><img width="200px" id="japan" src="https://images.pexels.com/photos/34328600/pexels-photo-34328600.jpeg?auto=compress&fp-y=0.699999988079071&h=500&dpr=1" alt=""</li>
+        <li><img width="200px" id="prayer" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE7JwwIaM5Hc1bipJV8p9UMJs6HpZRxoHbvnhWZ7hp1Q&s=10" alt=""</li>
+        <li><img width="200px" id="owl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqL8WmoTllPcpcnOBiN9mnKWVoUVNWdroL9E8RJ5mwQ&s=10" alt=""</li>
+        <li><img width="200px" id="river" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_CDng-oYwJ5j15Hp8K6veA4XDCK7sLH5ggpcaNt_e1A&s=10" alt=""</li>
+        <li><a style="color:aliceblue" href="https://www.google.com/" id="google">Google</a></li>
+        
+        </ul>
+
+    </div>
+    
+</body>
+<script>
+    // document.getElementById('owl').onclick = function(){
+    //     alert("owl clicked")
+    // }
+
+    //attachEvent()
+    // jQuery - on
+
+    // type, timestamp, defaultPrevented
+    // target, toElement, srcElement, currentTarget
+    // clientX, clientY, screenX, screenY
+    // altkey, ctrlkey, shiftkey, keyCode
+
+    // document.getElementById('owl').addEventListener('click', function(e){
+    //     console.log(e);
+        
+        
+    // },false)
+  
+// // EventPropagation - eventbubbling(false) /eventcapturing(true)
+
+//  document.getElementById('images').addEventListener('click', function(e){
+//         console.log("clicked inside the ul");  
+//     },false)
+
+//     document.getElementById('owl').addEventListener('click', function(e){
+//         console.log("owlclicked");
+//         e.stopPropagation()
+        
+        
+//     },false)
+
+//     document.getElementById('google').addEventListener('click',function(e){
+//         e.preventDefault()
+//         e.stopPropagation()
+//         console.log("googleclicked");
+        
+//     },false)=
+
+
+
+
+document.querySelector('#images').addEventListener('click',function(e){
+    console.log(e.target.tagName);
+    if(e.target.tagName === "IMG"){
+        console.log(e.target.id);
+        let removeIt = e.target.parentNode
+        removeIt.remove()
+        
+    }
+    
+})
+
+//  removeIt.parentNode.removeChild(removeIt)
+
+   
+</script>
+</html>

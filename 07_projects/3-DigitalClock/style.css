@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #212121;
+    color:#fff;
+}
+.center{
+    display: flex;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+#clock{
+    font-size:40px;
+    background-color: orange;
+    padding: 20px 50px;
+    margin-top: 10px;
+    border-radius:10px;
+}
+
+
+
+.nav{
+    height : 100px;
+    width : 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: rgb(86, 170, 170);
+
+    
+}
+.hr{
+    height: 2px;
+    width: 100%;
+    background-color: rgb(69, 69, 103);
+}
+
+#erp{
+    height:40px;
+    width:100px;
+    border: 1px black solid;
+    padding: 20px 20px 5px 50px;
+    background-color: silver;
+}
+
+
+
+#youtube{
+    height:40px;
+    width:120px;
+    border: 1px black solid;
+    padding : 20px 20px 5px 20px;
+}
+
+
+

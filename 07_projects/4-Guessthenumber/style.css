@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#game{
+    color:black;
+}
+
+#wrapper{
+   background-color:dimgray;
+   color:white;
+   height:100vh;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap:50px;
+
+    
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+    
+}
+#subt{
+    background-color: black;
+    color:aliceblue;
+    padding: 10px 10px;
+    border-radius: 10px;
+}
+
+.resultParas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#guess {
+    font-weight: bold;
+}
+
+
+
+
+
+
+.nav{
+    height : 100px;
+    width : 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: rgb(86, 170, 170);
+
+    
+}
+.hr{
+    height: 2px;
+    width: 100%;
+    background-color: rgb(69, 69, 103);
+}
+
+#erp{
+    height:40px;
+    width:100px;
+    border: 1px black solid;
+    padding: 20px 20px 5px 50px;
+    background-color: silver;
+}
+
+
+
+#youtube{
+    height:40px;
+    width:120px;
+    border: 1px black solid;
+    padding : 20px 20px 5px 20px;
+}
+
+
+
